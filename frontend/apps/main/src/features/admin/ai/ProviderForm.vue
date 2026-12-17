@@ -224,6 +224,12 @@ const completionPresets = [
     model: 'openai/gpt-5.4-mini'
   },
   {
+    value: 'aimlapi',
+    label: 'AI/ML API',
+    base_url: 'https://api.aimlapi.com/v1',
+    model: 'openai/gpt-5.4-mini'
+  },
+  {
     value: 'groq',
     label: 'Groq',
     base_url: 'https://api.groq.com/openai/v1',
